@@ -1,0 +1,19 @@
+# Dataset
+dataset/
+*.mat
+*.xlsx
+
+# Outputs / checkpoints
+outputs/
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# macOS
+.DS_Store

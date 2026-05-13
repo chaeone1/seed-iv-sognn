@@ -1,0 +1,16 @@
+[project]
+name = "seed-iv-sognn"
+version = "0.1.0"
+description = "Reproducible SOGNN pipeline for SEED-IV EEG emotion recognition and electrode ablation."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "scipy",
+  "torch",
+  "scikit-learn",
+  "pandas",
+  "openpyxl",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
